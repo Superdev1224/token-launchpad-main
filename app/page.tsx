@@ -21,6 +21,15 @@ export const faqs = [
 ]
 
 export default function Home() {
+
+  const handleCreateToken = () => {
+    window.location.href = '/create-token'
+  }
+
+  const handleCreateLiquidity = () => {
+    window.location.href = 'https://raydium.io/liquidity-pools/'
+  }
+
   return (
     <div className="min-h-screen bg-[#121212] bg-gradient-to-b from-[rgba(0,40,40,0.3)] to-transparent">
       {/* Hero Section */}
@@ -31,8 +40,8 @@ export default function Home() {
             Launch Tokens, and Create Liquidity Pool. Effortless and no coding required!
           </p>
           <div className="flex gap-4">
-            <Button className="bg-cyan-400 hover:bg-cyan-500 text-black px-8 py-6 text-lg">Create Token</Button>
-            <Button variant="outline" className="border-cyan-400 text-cyan-400 hover:bg-cyan-400/10 px-8 py-6 text-lg">
+            <Button className="bg-cyan-400 hover:bg-cyan-400/30 text-black px-8 py-6 text-lg" onClick={handleCreateToken}>Create Token</Button>
+            <Button onClick={handleCreateLiquidity} className="bg-cyan-400 text-black hover:bg-cyan-400/30 px-8 py-6 text-lg">
               Create Liquidity
             </Button>
           </div>
